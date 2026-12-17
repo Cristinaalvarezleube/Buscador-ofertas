@@ -8,9 +8,7 @@
 
 ## 2. Quién la usa
 
-- **Yo (la candidata):** única usuaria. Reviso las opciones que me trae la herramienta y decido a cuáles me presento. Las candidaturas las envío yo, siempre.
-
-[PREGUNTA: ¿Alguien más debería verla o usarla, por ejemplo un orientador laboral o un mentor?]
+- **Yo (la candidata):** única usuaria. Nadie más la usa ni la ve. Reviso las opciones que me trae la herramienta y decido a cuáles me presento. Las candidaturas las envío yo, siempre.
 
 ## 3. Funcionalidades del MVP
 
@@ -33,38 +31,36 @@
 - «Soy apta» significa **cumplir los requisitos de la oferta**. Las ofertas en las que no cumplo algún requisito no aparecen.
 - Solo aparecen ofertas en Madrid y con salario desde 45.000 €; las híbridas salen primero.
 - Las ofertas que no publican el salario también me llegan, marcadas como **«salario no indicado»**.
-- Cada día recibo un correo con al menos 5 ofertas aptas (o un aviso claro si ese día no las hay).
+- **De lunes a viernes, a las 9:00**, recibo un correo con al menos 5 ofertas aptas (o un aviso claro si ese día no las hay). Sábados y domingos no hay correo.
 - Cada oferta del correo trae el **enlace directo a la oferta original** y, en dos o tres frases, por qué cumplo sus requisitos.
 - Si la misma oferta está en varios portales, aparece una sola vez, y una oferta que ya me llegó no se repite otro día.
+- Puedo marcar cada oferta como **«ya me presenté»** o **«no me interesa»**, y la herramienta lo recuerda.
 
 [PREGUNTA: ¿Qué otros portales entran en el «etc.»? ¿Webs de empleo de empresas concretas, portales públicos…?]
-[PREGUNTA: ¿A qué hora quieres recibir el correo? ¿También sábados y domingos?]
-[PREGUNTA: ¿Quieres poder decirle a la herramienta «ya me presenté» o «no me interesa» para alguna oferta, o te basta con el correo diario?]
 
 ### 3.3 Un CV adaptado a cada oferta, preparado para los filtros automáticos
 **Como** candidata, **puedo** tener para cada oferta del correo una versión de mi CV adaptada a esa oferta y preparada para pasar los filtros automáticos de selección que usan las empresas (ATS), **para** aumentar las posibilidades de que mi candidatura llegue a una persona.
 
 **Está terminada cuando…**
-- Cada oferta del correo viene con su CV adaptado, listo para descargar y usar.
+- Cada oferta del correo viene con su CV adaptado **en PDF**, listo para descargar y usar.
+- Cada oferta trae **dos versiones del CV, en español y en inglés**. Primero va la del idioma de la oferta: si la oferta está en inglés, primero la inglesa y luego la española; si está en español, al revés.
 - El CV adaptado usa las mismas palabras clave y nombres de puesto que la oferta, siempre que correspondan a algo que de verdad está en mi CV.
 - Destaca primero la experiencia y las habilidades que más piden en esa oferta.
 - Tiene un formato sencillo que los filtros automáticos leen bien: sin tablas, columnas, gráficos ni fotos que los confundan, y con apartados de nombre habitual (Experiencia, Formación, Habilidades, Idiomas).
 - Cada CV adaptado indica qué cambios se han hecho respecto a mi CV original, para que lo revise en un minuto antes de usarlo.
 - **Nunca** añade experiencia, títulos, idiomas ni habilidades que no estén en mi CV original.
 
-[PREGUNTA: ¿En qué formato quieres los CV adaptados: Word (editable), PDF o ambos?]
-[PREGUNTA: ¿Los CV adaptados van en el mismo idioma que la oferta (por ejemplo, en inglés si la oferta está en inglés)?]
 
 ## 4. Lo que NO hace
 
 - **No envía candidaturas** ni rellena formularios en mi nombre. Me presento yo.
 - **No contacta** con empresas ni con reclutadores.
-- No escribe cartas de presentación (en esta primera versión).
+- No escribe cartas de presentación.
 - No inventa ni exagera nada en los CV adaptados.
 - No prepara entrevistas.
 - No guarda ni muestra ofertas ya cerradas.
 
-[PREGUNTA: ¿Quieres que en el futuro te ayude con cartas de presentación o con un seguimiento de tus candidaturas (respuestas, entrevistas)? Si es así, lo apunto como «siguiente versión».]
+**Para una siguiente versión:** seguimiento de mis candidaturas (a qué ofertas me he presentado, respuestas de las empresas, entrevistas).
 
 ## 5. Datos que maneja
 
@@ -78,7 +74,8 @@
 | Ofertas de empleo (puesto, empresa, ubicación, requisitos, condiciones, fecha, enlace) | Portales de empleo |
 | Nivel de encaje y explicación de cada oferta | Lo calcula la herramienta |
 | Ofertas que ya me ha enviado (para no repetirlas) | Lo guarda la herramienta |
-| CV adaptados a cada oferta [PERSONAL] | Los prepara la herramienta a partir de mi CV |
+| Mis marcas sobre cada oferta («ya me presenté», «no me interesa») [PERSONAL] | Las pongo yo |
+| CV adaptados a cada oferta, en PDF, en español e inglés [PERSONAL] | Los prepara la herramienta a partir de mi CV |
 
 ## 6. Conexiones
 
@@ -112,9 +109,9 @@ Todo lo demás (traer ofertas, filtrar por Madrid y salario, enviar el correo) n
 - **Cada día recibo en mi correo al menos 5 ofertas activas** en Madrid, desde 45.000 €, cuyos requisitos cumplo.
 - **Todos los enlaces del correo llevan directamente a la oferta** y la oferta sigue abierta.
 - **Envío 5 candidaturas al día** a partir de lo que me trae la herramienta.
-- **De cada 10 ofertas que me envía, al menos [PREGUNTA: ¿cuántas?] me parecen realmente adecuadas.**
-- **Tardo menos de [PREGUNTA: ¿cuántos minutos?] al día** en elegir mis candidaturas, frente a lo que tardo hoy buscando a mano.
+- **De cada 10 ofertas que me envía, al menos 5 me parecen realmente buenas** (lo veo con mis marcas).
+- **Tengo elegidas mis 5 candidaturas del día en 20 minutos o menos.**
 - **Cada oferta del correo trae su CV adaptado**, y al revisarlo no encuentro nada que no sea cierto.
-- **Los CV adaptados pasan los filtros automáticos:** [PREGUNTA: ¿cómo quieres medirlo? Por ejemplo, revisándolos con un comprobador de CV para ATS, o contando cuántas candidaturas pasan a la siguiente fase frente a antes.]
+- **Los CV adaptados pasan los filtros automáticos:** los reviso con un comprobador de CV para ATS. [PREGUNTA: ¿Qué puntuación mínima del comprobador das por buena? Por ejemplo, 80 sobre 100.]
 - **Ninguna oferta cerrada ni repetida** se cuela en la lista.
 - **Nunca** se ha enviado nada en mi nombre.
