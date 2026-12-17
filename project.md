@@ -24,7 +24,7 @@
 - Si actualizo el CV en «Entrevistas» o cambio las preferencias, la búsqueda siguiente ya los tiene en cuenta.
 
 ### 3.2 Cada día, en mi correo, solo las ofertas para las que soy apta
-**Como** candidata, **puedo** recibir cada día en mi correo las ofertas activas de los portales de empleo que uso (LinkedIn, InfoJobs, Indeed…) cuyos requisitos cumplo, con el enlace directo a cada una, **para** no ir portal por portal y elegir rápido mis 5 candidaturas del día.
+**Como** candidata, **puedo** recibir cada día en mi correo las ofertas activas de los portales de empleo que uso (LinkedIn, InfoJobs e Indeed) cuyos requisitos cumplo, con el enlace directo a cada una, **para** no ir portal por portal y elegir rápido mis 5 candidaturas del día.
 
 **Está terminada cuando…**
 - Se revisan cada día las ofertas nuevas de esos portales y solo se incluyen las que siguen abiertas.
@@ -35,8 +35,6 @@
 - Cada oferta del correo trae el **enlace directo a la oferta original** y, en dos o tres frases, por qué cumplo sus requisitos.
 - Si la misma oferta está en varios portales, aparece una sola vez, y una oferta que ya me llegó no se repite otro día.
 - Puedo marcar cada oferta como **«ya me presenté»** o **«no me interesa»**, y la herramienta lo recuerda.
-
-[PREGUNTA: ¿Qué otros portales entran en el «etc.»? ¿Webs de empleo de empresas concretas, portales públicos…?]
 
 ### 3.3 Un CV adaptado a cada oferta, preparado para los filtros automáticos
 **Como** candidata, **puedo** tener para cada oferta del correo una versión de mi CV adaptada a esa oferta y preparada para pasar los filtros automáticos de selección que usan las empresas (ATS), **para** aumentar las posibilidades de que mi candidatura llegue a una persona.
@@ -49,7 +47,6 @@
 - Tiene un formato sencillo que los filtros automáticos leen bien: sin tablas, columnas, gráficos ni fotos que los confundan, y con apartados de nombre habitual (Experiencia, Formación, Habilidades, Idiomas).
 - Cada CV adaptado indica qué cambios se han hecho respecto a mi CV original, para que lo revise en un minuto antes de usarlo.
 - **Nunca** añade experiencia, títulos, idiomas ni habilidades que no estén en mi CV original.
-
 
 ## 4. Lo que NO hace
 
@@ -79,7 +76,7 @@
 
 ## 6. Conexiones
 
-- **Portales de empleo** (LinkedIn, InfoJobs, Indeed y los que se añadan): solo para **leer** ofertas publicadas. Nunca para enviar nada.
+- **Portales de empleo** (LinkedIn, InfoJobs e Indeed): solo para **leer** ofertas publicadas. Nunca para enviar nada.
 - **Mi correo electrónico:** para recibir cada día el resumen de ofertas con sus enlaces directos y sus CV adaptados. Solo me escribe a mí.
 - **Mi proyecto «Entrevistas»:** de ahí se toma mi CV original. Solo se lee; no se modifica.
 
