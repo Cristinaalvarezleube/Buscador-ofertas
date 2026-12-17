@@ -112,6 +112,6 @@ Todo lo demás (traer ofertas, filtrar por Madrid y salario, enviar el correo) n
 - **De cada 10 ofertas que me envía, al menos 5 me parecen realmente buenas** (lo veo con mis marcas).
 - **Tengo elegidas mis 5 candidaturas del día en 20 minutos o menos.**
 - **Cada oferta del correo trae su CV adaptado**, y al revisarlo no encuentro nada que no sea cierto.
-- **Los CV adaptados pasan los filtros automáticos:** los reviso con un comprobador de CV para ATS. [PREGUNTA: ¿Qué puntuación mínima del comprobador das por buena? Por ejemplo, 80 sobre 100.]
+- **Los CV adaptados pasan los filtros automáticos:** al revisarlos con un comprobador de CV para ATS, todos sacan **80 sobre 100 o más**.
 - **Ninguna oferta cerrada ni repetida** se cuela en la lista.
 - **Nunca** se ha enviado nada en mi nombre.
