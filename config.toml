@@ -1,0 +1,29 @@
+# Preferencias de búsqueda de Cristina.
+# Puedes cambiar estos valores directamente desde GitHub (botón del lápiz).
+
+[busqueda]
+# Ciudad donde buscar ofertas.
+ciudad = "Madrid"
+# Salario mínimo anual bruto, en euros. Las ofertas sin salario publicado
+# también se envían, marcadas como «salario no indicado».
+salario_minimo = 45000
+# Las ofertas híbridas aparecen primero, pero no es obligatorio.
+preferir_hibrido = true
+# Portales de los que se aceptan ofertas.
+portales = ["LinkedIn", "InfoJobs", "Indeed"]
+# Puestos que buscar. Si se deja vacío, se deducen de tu CV.
+puestos = []
+# Antigüedad máxima de las ofertas: "today", "3days", "week" o "month".
+antiguedad = "3days"
+
+[correo]
+# Hora (de Madrid) a partir de la que se envía el correo, de lunes a viernes.
+hora = 9
+# Mínimo de ofertas que te gustaría recibir cada día.
+minimo_ofertas = 5
+# Máximo de ofertas por correo (cada una lleva sus CV adaptados).
+maximo_ofertas = 10
+
+[evaluacion]
+# Cuántas ofertas revisa a fondo como máximo cada día (controla el coste).
+maximo_a_revisar = 30
